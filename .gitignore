@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.venv/
+*.log
+# 运行期数据库（首次启动自动建表并写入演示数据）
+data/campus.db
